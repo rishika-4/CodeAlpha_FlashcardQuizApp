@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FlashcardQuizApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#6545A5</item>
+        <item name="colorPrimaryDark">#4A327A</item>
+        <item name="colorAccent">#6545A5</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F5F3FF</item>
+        <item name="android:navigationBarColor">#F5F3FF</item>
+    </style>
+</resources>
